@@ -16,7 +16,9 @@
 Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę uzupełniacie w trakcie pracy.
 
 ### 1. Zjawisko i pytanie badawcze
-*O co pytam?*
+Jak na przestrzeni lat zmieniają się komentarze pod materiałami na kanale YouTube GargamelVlog?
+Czy wszelkie kontrowersje oddziałują na przejawiane komentarze?
+Jaki czas jest potrzebny by negatywne komentarze ustały/zmalały?
 
 [Wpisz jedno główne pytanie badawcze i jedno lub dwa pytania pomocnicze.]
 
